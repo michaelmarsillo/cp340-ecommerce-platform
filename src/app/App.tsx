@@ -6,6 +6,7 @@ import { CollectionPage } from '../features/catalog/CollectionPage';
 import { HomePage } from '../features/home/HomePage';
 import { BlogPage } from '../features/blog/BlogPage';
 import { PrivacyPage } from '../features/privacy/PrivacyPage';
+import { CommitmentsPage } from '../features/commitments/CommitmentsPage';
 import { NotFoundPage } from './NotFoundPage';
 import { RouteEffects } from './RouteEffects';
 import { CheckoutResultPage } from '../features/checkout/CheckoutResultPage';
@@ -47,6 +48,7 @@ export function App() {
             }
           />
           <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/commitments" element={<CommitmentsPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/cart" element={<CartPage />} />
           <Route path="/checkout/success" element={<CheckoutResultPage key="success" />} />

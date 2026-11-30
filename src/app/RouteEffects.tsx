@@ -40,6 +40,11 @@ const pages: Record<string, { title: string; description: string; robots?: strin
     description:
       'Read Moss & Mind field notes on mindful study breaks, student life, and the ideas behind our fictional tea and nootropic concepts.',
   },
+    '/commitments': {
+    title: 'Our Commitments | Moss & Mind',
+    description:
+      'See the sustainable packaging and sourcing practices the Moss & Mind course concept proposes, with researched supplier examples.',
+  },
   '/privacy': {
     title: 'Privacy Notice | Moss & Mind',
     description:
