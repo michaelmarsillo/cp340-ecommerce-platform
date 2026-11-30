@@ -25,6 +25,7 @@ export function SiteFooter() {
         <p>© {new Date().getFullYear()} Moss & Mind · A CP340 student project</p>
         <nav className="footer-links" aria-label="Footer">
           <Link to="/contact">Contact</Link>
+          <Link to="/commitments">Our commitments</Link> ·{' '}
           <Link to="/privacy">Privacy & demo information</Link>
         </nav>
       </div>
